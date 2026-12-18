@@ -1,13 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">VLSC AI Notes Lab07</string>
-    <string name="header_title">VLSC AI Notes</string>
-    <string name="header_subtitle">Room Database &amp; Coroutines (Lab 07)</string>
-    <string name="hint_title">Tiêu đề</string>
-    <string name="hint_content">Nội dung</string>
-    <string name="btn_save">Lưu Note</string>
-    <string name="btn_update">Cập nhật Note</string>
-    <string name="btn_cancel_edit">Hủy sửa</string>
-    <string name="status_count">Tổng số Note: %d</string>
-    <string name="empty_notes_hint">Chưa có ghi chú nào. Hãy thêm ghi chú đầu tiên!</string>
-    <string name="error_empty_fields">Vui lòng nhập đầy đủ Tiêu đề và Nội dung!</string>
+    <string name="app_name">VLSC AI Chatbot</string>
+    <string name="hint_prompt">Nhập câu hỏi cho Gemini</string>
+    <string name="btn_send">Gửi</string>
+    <string name="label_user">Bạn</string>
+    <string name="label_ai">Gemini AI</string>
+    <string name="content_desc_loading">AI đang suy nghĩ</string>
+    <string name="error_quota">Bạn gửi quá nhanh hoặc đã hết hạn mức (429). Vui lòng chờ một lát rồi thử lại.</string>
+    <string name="error_network">Không kết nối được mạng hoặc AI phản hồi quá lâu. Kiểm tra Internet và thử lại.</string>
+    <string name="error_generic">Đã xảy ra lỗi khi gọi Gemini. Kiểm tra API Key và xem Logcat.</string>
 </resources>
